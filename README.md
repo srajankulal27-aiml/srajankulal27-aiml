@@ -34,7 +34,22 @@
 
 ## 𝐒𝐨𝐜𝐢𝐚𝐥𝐬
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr_spike_error) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/srajanmkulal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srajanaiml27@gmail.com)
+<p align="center">
+  <a href="https://instagram.com/mr_spike_error">
+    <img src="https://img.icons8.com/fluency/96/instagram-new.png"
+         width="90" alt="Instagram"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/srajanmkulal">
+    <img src="https://img.icons8.com/fluency/96/linkedin.png"
+         width="90" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:srajanaiml27@gmail.com">
+    <img src="https://img.icons8.com/fluency/96/gmail-new.png"
+         width="90" alt="Email"/>
+  </a>
+</p>
 
 # 𝐓𝐞𝐜𝐡 𝐒𝐭𝐚𝐜𝐤
 
