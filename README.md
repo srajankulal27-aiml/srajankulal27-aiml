@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="./assets/quote-animation.gif"
+    width="100%"
+    alt="The best way to predict the future is to invent it."
+  />
+</p>
 
 <p align="center">
   <img
