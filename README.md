@@ -1,9 +1,9 @@
 
 <p align="center">
   <img
-    src="./assets/Linkdien%20Banner.png"
+    src="./assets/Linkdien%20Banner%20dark.png"
     width="100%"
-    alt="𝐒𝐫𝐚𝐣𝐚𝐧 𝐌 𝐊𝐮𝐥𝐚𝐥 - 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐁𝐚𝐧𝐧𝐞𝐫"
+    alt="Srajan M Kulal - Dark Developer Banner"
   />
 </p>
 
