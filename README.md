@@ -1,3 +1,13 @@
+
+<p align="center">
+  <img
+    src="./assets/Linkdien%20Banner.png"
+    width="100%"
+    alt="Srajan M Kulal - Developer Banner"
+  />
+</p>
+
+
 # 💫 About Me:
 ### About Me<br><br>- Currently working on **AI/ML projects and intelligent applications**.<br>- Interested in collaborating on **Artificial Intelligence, Machine Learning, and Generative AI projects**.<br>- Exploring **Deep Learning, Natural Language Processing, and Backend Development**.<br>- Skilled in **Python, Django, SQL, Data Analytics, and Machine Learning**.<br>- Interested in building practical solutions to solve real-world problems.<br>- Continuously learning and exploring emerging technologies.<br>- Aspiring to become an **AI/ML Engineer** and contribute to impactful technology solutions.<br><br>
 
