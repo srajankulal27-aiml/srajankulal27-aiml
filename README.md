@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="./assets/Linkdien%10Banner%10dark.png"
+    src="./assets/Linkdien%20Banner%20dark.png"
     width="100%"
     alt="Srajan M Kulal - Dark Developer Banner"
   />
