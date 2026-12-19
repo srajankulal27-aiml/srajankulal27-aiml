@@ -6,14 +6,6 @@
   />
 </p>
 
-<p align="center">
-  <img
-    src="./assets/Linkdien%20Banner%20dark.png"
-    width="100%"
-    alt="Srajan M Kulal - Dark Developer Banner"
-  />
-</p>
-
 # 𝐀𝐛𝐨𝐮𝐭 𝐌𝐞
 
 - 𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐨𝐧 **𝐀𝐈/𝐌𝐋 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐧𝐝 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬**.
