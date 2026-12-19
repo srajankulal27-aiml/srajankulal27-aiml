@@ -40,13 +40,6 @@
 
 
 ## 𝐒𝐨𝐜𝐢𝐚𝐥𝐬
-
-<p align="center">
-  <a href="https://instagram.com/mr_spike_error">
-    <img src="https://img.icons8.com/fluency/96/instagram-new.png"
-         width="90" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://linkedin.com/in/srajanmkulal">
     <img src="https://img.icons8.com/fluency/96/linkedin.png"
          width="90" alt="LinkedIn"/>
